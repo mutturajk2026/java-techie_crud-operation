@@ -4,13 +4,15 @@ import com.javatechie.crud.example.entity.Product;
 import com.javatechie.crud.example.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-//
 
-//doing R&D
 import java.util.List;
 
 @Service
 public class ProductService {
+
+
+
+    /// ////////////
     @Autowired
     private ProductRepository repository;
 
